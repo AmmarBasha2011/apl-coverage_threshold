@@ -1,0 +1,20 @@
+{
+  "name": "coverage_threshold",
+  "package": "coverage-threshold",
+  "version": "1.0.0",
+  "title": "مكتبة coverage_threshold للغة APL",
+  "description": "مكتبة coverage_threshold للغة APL. كلمات عربية للغة APL تلف حزمة coverage_threshold.",
+  "entry": "coverage_threshold_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "coverage-threshold"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "coverage_threshold"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-coverage_threshold"
+}
